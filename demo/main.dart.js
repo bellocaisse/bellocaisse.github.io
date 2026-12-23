@@ -72804,7 +72804,7 @@ n=q?B.vl:B.vk
 m=$.n
 q=q?A.l(m,"Aucun produit pour le moment",B.q):A.l(m,"Aucun article trouv\xe9",B.q)
 q=new A.kA(n,q,r.a.a.length===0?A.l($.n,u.fg,B.q):i,i,i,i)
-r=q}else{r=A.aQ(h.b.a.h(0,"show_cost_pos"))==="1"?0.98:1.15
+r=q}else{r=A.aQ(h.b.a.h(0,"show_cost_pos"))==="1"?0.85:1.15
 q=J.b_(j.f)
 r=new A.MO(new A.aUe(170,10,10,r),new A.Gt(new A.bbc(j,h),q,!0,!0,!0,A.bta(),i),B.a95,B.aR,!1,i,i,B.ij,!1,i,i,q,B.a3,i,i,B.M,B.c_,i)}l=A.c8(A.b([new A.be(B.dZ,o,i),A.du(r,1)],p),B.V,B.S,B.ao)
 k=new A.ahx(j.gaK6(),i)
